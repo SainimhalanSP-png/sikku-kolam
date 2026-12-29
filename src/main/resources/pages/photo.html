@@ -1,0 +1,33 @@
+Read a kolam from a photo - Sikku
+<h1 class="unseen">Read a kolam from a photo</h1>
+<div class="board reading">
+  <section class="board-floor floor-surface" aria-label="The photo">
+    <div class="photo" id="photo">
+      <div class="drop" id="drop">
+        <label><strong>Choose a photo of a kolam</strong>Taken from straight above if you can, with every dot in it.
+          <input type="file" id="file" accept="image/jpeg,image/png,image/webp"></label>
+        <button type="button" id="example"><img src="/img/stone-floor.jpg" alt="" width="120" height="90"> No photo at hand? Try this one.</button>
+      </div>
+      <canvas id="canvas" hidden tabindex="0" aria-label="The photo with a mark for every dot"></canvas>
+    </div>
+    <div class="board-bar"><p><span id="says" role="status">The photo is only read, not kept.</span>
+        <span id="credit" hidden>Photo by <a href="https://commons.wikimedia.org/wiki/File:%22kolam.jpg">Arivumathi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</span></p>
+      <button type="button" class="quiet on-floor" id="other" hidden>Choose another photo</button></div>
+  </section>
+  <div class="board-side">
+    <section>
+      <h2>1. Lay the same dots</h2>
+{dots}    </section>
+    <section>
+      <h2>2. Put the marks on the dots</h2>
+      <p>Drag the four yellow rings onto their dots. The small marks follow. If one still sits beside its dot, drag that one too.</p>
+    </section>
+    <section>
+      <h2>3. Read the lines</h2>
+      <p id="middles-row"><label class="tick"><input type="checkbox" id="middles"> Some lines cross in the middle of four dots</label></p>
+      <p class="actions"><button type="button" class="button" id="read" disabled>Read the lines</button> <button type="button" class="quiet" id="again" hidden>Move the marks</button></p>
+      <p class="answer" id="answer" role="status"></p>
+      <p class="actions" id="next" hidden><a class="button" id="write">Write it in the notebook</a> <a id="board">Open it on the board</a></p>
+    </section>
+  </div>
+</div>

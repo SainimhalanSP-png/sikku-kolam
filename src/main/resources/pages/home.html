@@ -1,0 +1,50 @@
+Sikku: a notebook for looped kolams
+<section class="hero floor-surface">
+  <div class="hero-text">
+    <h1>Which way did the line go?</h1>
+    <p>A photograph keeps a finished kolam. It doesn’t keep where the hand started, which way the line went round the
+      dots, or where the kolam is from. This notebook does.</p>
+    <p class="actions">
+      <a class="button on-floor" href="/draw" id="open-board">Draw a kolam</a>
+      <a href="/notebook">Open the notebook</a>
+    </p>
+  </div>
+  <div class="hero-kolam">
+    <div class="floor" id="floor"></div>
+    <div class="hero-status">
+      <p id="status" aria-live="polite"></p>
+      <button type="button" class="quiet on-floor" id="again">Draw it again</button>
+      <button type="button" class="quiet on-floor" id="join" hidden>Make it one line</button>
+    </div>
+  </div>
+</section>
+
+<section class="paper" aria-labelledby="lately">
+  <div class="paper-head">
+    <h2 class="penned" id="lately">In the notebook</h2>
+    <a href="/notebook">See every page</a>
+  </div>
+  <ul class="drawn" id="lately-list"></ul>
+</section>
+
+<section class="wall three" aria-labelledby="rules-title">
+  <h2 id="rules-title">Three things make it a sikku kolam</h2>
+  <ol>
+    <li><div class="rule-kolam" data-rule="round"></div><h3>The line goes round every dot</h3>
+      <p>Dots are never joined up or left out. Each one is circled.</p></li>
+    <li><div class="rule-kolam" data-rule="cross"></div><h3>Lines cross only at points</h3>
+      <p>Where two dots share a line it crosses halfway between them, and goes straight on.</p></li>
+    <li><div class="rule-kolam" data-rule="closed"></div><h3>Every line comes back to its start</h3>
+      <p>There are no loose ends. Some kolams are a single line, others are several woven together.</p></li>
+  </ol>
+  <p><a href="/rules">Where these rules come from, and what else follows from them</a></p>
+</section>
+
+<section class="wall ask" aria-labelledby="ask-title">
+  <div>
+    <h2 id="ask-title">Write one down</h2>
+    <p><span id="season"></span>Watch somebody draw, on a doorstep near you or in a video. Note where
+      the hand starts, which way it goes round the dots, what the kolam is called and where it is from.</p>
+    <p class="actions"><a class="button" href="/add">Add a kolam</a> <a href="/sheet">Print a sheet to take along</a></p>
+  </div>
+</section>

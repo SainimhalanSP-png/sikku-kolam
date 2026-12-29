@@ -1,0 +1,8 @@
+# For a free copy of the site on render.com. The README says how, under "Putting it online".
+services:
+  - type: web
+    name: sikku-kolam
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /

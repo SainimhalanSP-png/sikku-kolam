@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content="A notebook for sikku kolams that keeps how each one is drawn and where it is from.">
+  <meta name="theme-color" content="#e6eef1">
+  <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="module" src="/js/page.js"></script>
+  <script type="module" src="/js/pages/{page}.js"></script>
+</head>
+<body class="on-{page}{copy}">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="wall">
+  <a class="name" href="/"><span lang="ta">சிக்கு</span> Sikku</a>
+  <nav aria-label="Main">
+    <a href="/draw" data-menu>Draw</a>
+    <a href="/notebook" data-menu>Notebook</a>
+    <a href="/photo" data-menu>From a photo</a>
+    <a href="/compare" data-menu>Compare</a>
+    <a href="/rules" data-menu>The rules</a>
+    <a href="/account" data-menu id="account-link">Sign in</a>
+  </nav>
+</header>
+<div class="step" aria-hidden="true"></div>
+<main id="main">
+{content}
+</main>
+<footer>
+  <p>Sikku is a student project for Amrita Darshanam, the Indian Knowledge Systems programme at Amrita Vishwa
+    Vidyapeetham, Chennai. {kept}</p>
+  <p><a href="/api/notebook.csv" download>Download the whole notebook as a table</a></p>
+</footer>
+</body>
+</html>

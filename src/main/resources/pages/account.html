@@ -1,0 +1,25 @@
+Your pages - Sikku
+<div class="plain" id="account">
+  <section class="narrow stack" id="outside" hidden>
+    <h1 id="title">Sign in</h1>
+    <p id="why">You need a name in this notebook only to write in it. Anyone can read it and draw.</p>
+    {trying}
+    <form id="form" class="stack">
+      <div><label class="field" for="name">Your name</label><input type="text" id="name" name="name" autocomplete="username" maxlength="40" required></div>
+      <div><label class="field" for="password">Password</label><input type="password" id="password" name="password" autocomplete="current-password" required>
+        <p class="help" id="password-help" hidden>At least 8 characters. Three or four words together work well.</p></div>
+      <p class="problem" id="problem" role="alert"></p>
+      <p class="actions"><button class="button" id="go">Sign in</button>
+        <button type="button" class="quiet" id="other">Make a new account</button></p>
+    </form>
+  </section>
+
+  <section id="inside" hidden>
+    <div class="paper-head"><h1 id="hello"></h1><button type="button" class="quiet" id="out">Sign out</button></div>
+    <div id="waiting" hidden><h2>Waiting for you to check</h2><ul class="drawn" id="waiting-list"></ul></div>
+    <h2>Pages you wrote</h2>
+    <p id="none" hidden>None yet. Draw a kolam somebody taught you, or start with <a href="/add">the questions to ask them</a>.</p>
+    <ul class="drawn" id="mine"></ul>
+    <p class="actions"><a class="button" href="/add">Add a kolam</a></p>
+  </section>
+</div>

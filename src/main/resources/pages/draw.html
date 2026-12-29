@@ -1,0 +1,47 @@
+Draw a kolam - Sikku
+<h1 class="unseen">Draw a kolam</h1>
+<div class="board">
+  <section class="board-floor floor-surface" aria-label="The floor">
+    <div class="floor" id="floor"></div>
+    <div class="board-bar">
+      <div class="tally"><strong id="lines">One line</strong><span id="swatches" aria-hidden="true"></span></div>
+      <div class="board-tools">
+        <button type="button" class="quiet on-floor" id="undo">Undo</button>
+        <button type="button" class="quiet on-floor" id="redo">Redo</button>
+        <button type="button" class="quiet on-floor" id="watch">Watch it drawn</button>
+      </div>
+    </div>
+    <p class="unseen" id="spoken" aria-live="polite"></p>
+  </section>
+
+  <div class="board-side">
+    <section>
+      <h2>Dots</h2>
+{dots}    </section>
+
+    <section>
+      <h2>Lines</h2>
+      <p id="hint">Tap between two dots. Crossing lines turn back, and lines that turn back cross.</p>
+      <p><label for="repeat">Each tap changes</label> <select id="repeat"></select></p>
+      <p class="actions">
+        <button type="button" class="button" id="join">Make it one line</button>
+        <label class="tick"><input type="checkbox" id="keep" checked> Keep it even</label>
+      </p>
+      <p class="answer" id="answer" role="status"></p>
+      <p class="again">Start again with <button type="button" class="quiet" id="every">every crossing</button>,
+        <button type="button" class="quiet" id="none">no crossings</button> or
+        <button type="button" class="quiet" id="surprise">a new one-line kolam</button>.</p>
+    </section>
+
+    <section>
+      <h2>Keep it</h2>
+      <p id="facts"></p>
+      <p class="actions"><a class="button" id="write" href="/add">Write it in the notebook</a></p>
+      <p class="actions tight">
+        <button type="button" class="quiet" id="print">Print it</button>
+        <button type="button" class="quiet" id="picture">Save a picture</button>
+        <button type="button" class="quiet" id="link">Copy its link</button>
+      </p>
+    </section>
+  </div>
+</div>

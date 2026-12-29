@@ -1,0 +1,49 @@
+A kolam - Sikku
+<article class="record" id="record">
+  <div class="record-drawing">
+    <div class="paper" id="drawing"></div>
+    <div class="player" id="player">
+      <button type="button" class="button" id="play">Watch it drawn</button>
+      <button type="button" class="quiet" id="back">Back one dot</button>
+      <button type="button" class="quiet" id="forward">On one dot</button>
+      <label class="unseen" for="speed">Speed</label>
+      <select id="speed"><option value=".45">slowly</option><option value="1" selected>at a steady pace</option><option value="2.4">quickly</option></select>
+    </div>
+    <p id="progress" role="status"></p>
+    <p id="order-from"></p>
+  </div>
+  <div class="record-words">
+    <h1 id="name">&nbsp;</h1>
+    <p class="tamil-name" id="name-tamil" lang="ta" hidden></p>
+    <div id="told"></div>
+    <p id="facts"></p>
+    <figure id="photo" hidden></figure>
+    <p class="actions">
+      <button type="button" class="button" id="practise">Practise it</button>
+      <a id="on-board" href="/draw">Change it on the board</a>
+    </p>
+    <p class="actions tight">
+      <button type="button" class="quiet" id="print">Print it to practise on paper</button>
+      <button type="button" class="quiet" id="picture">Save a picture</button>
+    </p>
+    <div id="relatives"></div>
+    <div id="keeper" hidden></div>
+    <p class="help" id="written"></p>
+  </div>
+</article>
+
+<dialog id="practice" class="floor-surface" aria-labelledby="practice-title">
+  <div class="practice-top">
+    <h2 id="practice-title">Practise it</h2>
+    <button type="button" class="quiet on-floor" id="practice-close">Close</button>
+  </div>
+  <div class="floor" id="practice-floor"></div>
+  <div class="practice-bottom">
+    <p id="practice-says" role="status"></p>
+    <div class="board-tools">
+      <label class="tick"><input type="checkbox" id="faint" checked> Show the lines faintly</label>
+      <button type="button" class="quiet on-floor" id="practice-undo">Undo one stroke</button>
+      <button type="button" class="quiet on-floor" id="practice-again">Sweep it clean</button>
+    </div>
+  </div>
+</dialog>

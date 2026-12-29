@@ -1,0 +1,96 @@
+Add a kolam - Sikku
+<section class="plain narrow" id="first" hidden>
+  <h1>Add a kolam</h1>
+  <p>Best done while you can see the hand that draws it, next to you or in a video. There are three things to do.</p>
+  {trying}
+  <ol class="ways">
+    <li>Put the kolam down, on the board or from a photograph.</li>
+    <li>If you can see the hand, follow the line with your finger the same way.</li>
+    <li>Write down where it is from and what it is called.</li>
+  </ol>
+  <p class="actions"><a class="button" href="/draw">Draw it on the board</a> <a href="/photo">Start from a photo</a> <a href="/sheet">Print the questions to take along</a></p>
+</section>
+
+<form class="adding" id="form" hidden novalidate>
+  <section class="floor-surface adding-floor" aria-label="The kolam and its drawing order">
+    <div class="floor" id="floor"></div>
+    <div class="adding-order">
+      <p id="order-says" role="status"></p>
+      <p class="actions">
+        <button type="button" class="button on-floor" id="record">Show the way the hand goes</button>
+        <button type="button" class="quiet on-floor" id="undo" hidden>Undo one stroke</button>
+        <button type="button" class="quiet on-floor" id="again" hidden>Start over</button>
+        <button type="button" class="quiet on-floor" id="skip" hidden>Leave it out</button>
+        <a id="board">Change the kolam</a>
+      </p>
+    </div>
+  </section>
+
+  <div class="adding-words stack">
+    <h1 id="title">Add a kolam</h1>
+    {trying}
+    <p class="good" id="sign-in" hidden>You need to be signed in to save this. <a id="sign-in-link">Sign in or make an account</a>. What you write here stays on this computer until then.</p>
+
+    <fieldset class="options">
+      <legend>How do you know this kolam? <span lang="ta">இந்தக் கோலம் உங்களுக்கு எப்படித் தெரியும்?</span></legend>
+      <label class="tick"><input type="radio" name="source" value="told"> Someone taught it to me</label>
+      <label class="tick"><input type="radio" name="source" value="seen"> I watched someone draw it</label>
+      <label class="tick"><input type="radio" name="source" value="photo"> I saw it on the ground and took a photo</label>
+      <label class="tick"><input type="radio" name="source" value="published"> I found it in a video, a book, a paper or on a website</label>
+      <label class="tick"><input type="radio" name="source" value="own"> I have always known it</label>
+    </fieldset>
+
+    <div data-for="published"><label class="field" for="citation">Where exactly?</label>
+      <input type="text" id="citation" name="citation" maxlength="400">
+      <p class="help">Who made it, its title and year, and the page or the web address.</p></div>
+
+    <div class="two">
+      <div><label class="field" for="name">What is it called? <span lang="ta">இதன் பெயர் என்ன?</span></label><input type="text" id="name" name="name" maxlength="80"></div>
+      <div><label class="field" for="nameTamil">The name in Tamil <span lang="ta">தமிழில்</span></label><input type="text" id="nameTamil" name="nameTamil" maxlength="80" lang="ta"></div>
+    </div>
+    <p class="help">Leave both empty if it has no name. Many don’t.</p>
+
+    <div data-for="told seen" class="stack">
+      <div class="two">
+        <div><label class="field" for="taughtBy">Who drew it? <span lang="ta">வரைந்தவர் யார்?</span></label><input type="text" id="taughtBy" name="taughtBy" maxlength="80"></div>
+        <div><label class="field" for="relation">Who are they to you? <span lang="ta">உங்களுக்கு என்ன உறவு?</span></label><input type="text" id="relation" name="relation" list="relations" maxlength="60"></div>
+      </div>
+      <fieldset class="options">
+        <legend>Ask them how they want to be named <span lang="ta">நோட்டில் எப்படிக் குறிப்பிடலாம்?</span></legend>
+        <label class="tick"><input type="radio" name="credit" value="name"> By name</label>
+        <label class="tick"><input type="radio" name="credit" value="relation"> <span id="credit-relation">Only as who they are to me</span></label>
+        <label class="tick"><input type="radio" name="credit" value="none" checked> Not at all</label>
+      </fieldset>
+    </div>
+
+    <div class="two">
+      <div><label class="field" for="place">Where is it drawn this way? <span lang="ta">எந்த ஊரில் இப்படிப் போடுவார்கள்?</span></label><input type="text" id="place" name="place" maxlength="80"></div>
+      <div><label class="field" for="district">District <span lang="ta">மாவட்டம்</span></label><input type="text" id="district" name="district" list="districts" maxlength="60"></div>
+      <div><label class="field" for="occasion">What is it drawn for? <span lang="ta">எப்போது போடுவார்கள்?</span></label><input type="text" id="occasion" name="occasion" list="occasions" maxlength="60"></div>
+      <div data-for="told seen own"><label class="field" for="learnt">When was it learnt? <span lang="ta">எப்போது கற்றுக்கொண்டது?</span></label><input type="text" id="learnt" name="learnt" maxlength="40" placeholder="around 1975, as a child"></div>
+    </div>
+
+    <div><label class="field" for="notes">What else do you know about it? <span lang="ta">இதைப் பற்றி வேறு என்ன தெரியும்?</span></label>
+      <textarea id="notes" name="notes" maxlength="2000"></textarea>
+      <p class="help" data-for="told seen">Where to begin, what usually goes wrong, a story, a song. Their own words are best, in Tamil or English.</p>
+      <p class="help" data-for="own">Where to begin, what usually goes wrong, a story, a song.</p>
+      <p class="help" data-for="photo published">What the drawing here can’t show, such as its size, its colours, flowers between the lines, or the day you saw it.</p></div>
+
+    <div class="two">
+      <div><label class="field" for="picture"><span data-for="photo">The photograph</span><span data-for="unknown told seen published own">A photograph, if you have one</span> <span lang="ta">புகைப்படம்</span></label><input type="file" id="picture" accept="image/jpeg,image/png">
+        <p class="good" id="brought" hidden>The photo you just read the lines from goes with this page. Choose a file only if you want a different one.</p></div>
+      <div data-for="unknown told seen published own"><label class="field" for="photoCredit">Who took it?</label><input type="text" id="photoCredit" maxlength="80"></div>
+    </div>
+    <p class="help">Only the floor, please, no faces and no house numbers. The place and time your phone hides inside a photo are removed.
+      <span data-for="published">If somebody else took it, its licence has to allow this. Write the licence next to their name.</span></p>
+
+    <label class="tick consent" data-for="told seen"><input type="checkbox" name="agreed" id="agreed">
+      <span>I told them that anyone can read this notebook, and they agreed to this page.
+        <span lang="ta">யாரும் படிக்கக்கூடிய நோட்டு இது என்று சொன்னேன்; அவர்கள் சம்மதித்தார்கள்.</span></span></label>
+
+    <p class="problem" id="problem" role="alert"></p>
+    <p class="actions"><button class="button" id="save">Write it in the notebook</button></p>
+  </div>
+
+  <datalist id="relations"></datalist><datalist id="districts"></datalist><datalist id="occasions"></datalist>
+</form>

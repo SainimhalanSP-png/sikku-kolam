@@ -1,0 +1,18 @@
+      <fieldset class="pair">
+        <legend class="unseen">How the rows sit</legend>
+        <label><input type="radio" name="style" value="ner"><svg viewBox="0 0 44 32" aria-hidden="true"><g id="straight-dots"></g></svg>
+          <span>Straight rows <span lang="ta">நேர் புள்ளி</span></span></label>
+        <label><input type="radio" name="style" value="idukku"><svg viewBox="0 0 44 32" aria-hidden="true"><g id="staggered-dots"></g></svg>
+          <span>Staggered rows <span lang="ta">இடுக்குப் புள்ளி</span></span></label>
+      </fieldset>
+      <div class="steppers">
+        <div class="stepper"><label for="longest">Longest row</label><button type="button" aria-label="Shorter">−</button><input id="longest" type="number" min="1" max="21"><button type="button" aria-label="Longer">+</button></div>
+        <div class="stepper"><label for="ends">Ends at</label><button type="button" aria-label="Fewer">−</button><input id="ends" type="number" min="1" max="21"><button type="button" aria-label="More">+</button></div>
+        <div class="stepper" id="how-many"><label for="count">Rows</label><button type="button" aria-label="Fewer rows">−</button><input id="count" type="number" min="1" max="19"><button type="button" aria-label="More rows">+</button></div>
+      </div>
+      <details>
+        <summary>Write the rows yourself</summary>
+        <label class="field" for="rows">Dots in each row, from top to bottom</label>
+        <input id="rows" type="text" inputmode="text" spellcheck="false" autocomplete="off" aria-describedby="rows-help">
+        <p class="help" id="rows-help"></p>
+      </details>

@@ -1,0 +1,9 @@
+# What Maven builds
+target/
+
+# The notebook itself. It also holds the accounts, so it does not go on GitHub
+data/
+
+.idea/
+.vscode/
+*.iml

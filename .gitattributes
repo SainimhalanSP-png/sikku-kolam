@@ -1,0 +1,4 @@
+# The same line ends on every computer.
+* text=auto eol=lf
+# Windows needs its own in these files, also when they are downloaded from GitHub.
+*.bat -text

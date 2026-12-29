@@ -1,0 +1,22 @@
+The notebook - Sikku
+<form class="sentence wall" id="filter" role="search">
+  <h1>The notebook</h1>
+  <p>Show kolams on
+    <select name="style" aria-label="How the rows sit"><option value="">any dots</option><option value="NER">straight rows of dots</option><option value="IDUKKU">staggered rows of dots</option></select>,
+    <select name="size" aria-label="How many dots"><option value="">of any size</option><option value="10">with up to 10 dots</option><option value="25">with up to 25 dots</option><option value="50">with up to 50 dots</option></select>,
+    drawn in
+    <select name="lines" aria-label="How many lines"><option value="">any number of lines</option><option value="one">a single line</option><option value="more">several lines</option></select>,
+    that
+    <select name="symmetry" aria-label="How even"><option value="">look any way</option><option value="turn">match when turned</option><option value="mirror">match in a mirror</option><option value="none">match neither way</option></select>,
+    <span id="place">from <select name="district" aria-label="District"><option value="">anywhere</option></select>,</span>
+    <span id="day">for <select name="occasion" aria-label="Occasion"><option value="">any day</option></select>,</span>
+    and
+    <select name="source" aria-label="How it got here"><option value="">however they got here</option></select>.
+  </p>
+  <div class="search"><label for="q">Or look for a name or a place</label> <input type="search" id="q" name="q" autocomplete="off"></div>
+</form>
+<section class="paper sheet-of-paper" aria-label="Kolams">
+  <div class="paper-head"><p class="penned found" id="found" role="status"></p><a href="/add" class="button">Add a kolam</a></div>
+  <ul class="drawn" id="pages"></ul>
+  <p><button type="button" class="button" id="more" hidden>Show more</button></p>
+</section>
